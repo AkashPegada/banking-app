@@ -1,0 +1,61 @@
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+**/target/
+!src/main/**/target/
+!src/test/**/target/
+
+### Logs ###
+*.log
+
+### Spring Boot ###
+# Embedded Tomcat, built JARs, Boot-specific cache
+*.jar
+*.war
+*.zip
+*.tar.gz
+spring.log
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### OS Files ###
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+### Build tools ###
+.build/
+dist/
+nbdist/
+nbbuild/
+.nbm/
+.nb-gradle/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### JetBrains ###
+/out/
+
+### Environment / Credentials ###
+# NEVER commit DB passwords or environment configs
+*.env
+.env.local
+.env.*.local
+
+### Misc ###
+*.class
+*.swp
+*.swo
